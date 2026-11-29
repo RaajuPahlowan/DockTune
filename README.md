@@ -1,5 +1,5 @@
 # DockTune
-A personal macOS menu-bar music controller inspired by [Needle](https://github.com/Yvsleyen00941/Needle). Independent implementation; no Needle code copied.
+A personal macOS menu-bar music controller
 
 ## Requirements
 macOS 13+, Xcode 15+ or compatible Swift command line tools. Music or Spotify installed. No API credentials or server.
