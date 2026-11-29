@@ -1,5 +1,5 @@
 # DockTune
-A personal macOS menu-bar music controller
+A personal macOS menu-bar music controller.
 
 ## Requirements
 macOS 13+, Xcode 15+ or compatible Swift command line tools. Music or Spotify installed. No API credentials or server.
