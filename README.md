@@ -1,6 +1,6 @@
 # DockTune
 
-A lightweight, native macOS music controller inspired by [Needle](https://github.com/Yvsleyen00941/Needle). DockTune displays your currently playing music in a compact floating player near the Dock, without adding a regular Dock icon.
+A lightweight, native macOS music controller. DockTune displays your currently playing music in a compact floating player near the Dock, without adding a regular Dock icon.
 
 Built for personal use with Swift, SwiftUI, AppKit, and AppleScript. No backend, API keys, subscription, or third-party Swift packages are required.
 
@@ -172,7 +172,7 @@ Keep the source code and build configuration in Git. Generated `.build/`, `.swif
 
 ## Acknowledgements
 
-Inspired by [Needle](https://github.com/Yvsleyen00941/Needle). DockTune is an independent implementation and is not affiliated with Needle, Apple, or Spotify.
+DockTune is an independent implementation and is not affiliated with Apple, or Spotify.
 
 ## Version 0.2: draggable player and live lyrics
 
