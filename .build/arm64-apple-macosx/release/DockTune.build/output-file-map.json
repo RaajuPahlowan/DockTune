@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/bdjobsmacmini2/Desktop/iOS Projects/DockTune/.build/arm64-apple-macosx/release/DockTune.build/DockTune.d",
+    "object": "/Users/bdjobsmacmini2/Desktop/iOS Projects/DockTune/.build/arm64-apple-macosx/release/DockTune.build/DockTune.o",
+    "swift-dependencies": "/Users/bdjobsmacmini2/Desktop/iOS Projects/DockTune/.build/arm64-apple-macosx/release/DockTune.build/primary.swiftdeps"
+  },
+  "/Users/bdjobsmacmini2/Desktop/iOS Projects/DockTune/Sources/DockTune/DockTune.swift": {
+    "object": "/Users/bdjobsmacmini2/Desktop/iOS Projects/DockTune/.build/arm64-apple-macosx/release/DockTune.build/DockTune.swift.o",
+    "swiftmodule": "/Users/bdjobsmacmini2/Desktop/iOS Projects/DockTune/.build/arm64-apple-macosx/release/DockTune.build/DockTune~partial.swiftmodule",
+    "swift-dependencies": "/Users/bdjobsmacmini2/Desktop/iOS Projects/DockTune/.build/arm64-apple-macosx/release/DockTune.build/DockTune.swiftdeps",
+    "diagnostics": "/Users/bdjobsmacmini2/Desktop/iOS Projects/DockTune/.build/arm64-apple-macosx/release/DockTune.build/DockTune.dia"
+  }
+}
