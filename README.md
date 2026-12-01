@@ -4,6 +4,10 @@ A lightweight, native macOS music controller. DockTune displays your currently p
 
 Built for personal use with Swift, SwiftUI, AppKit, and AppleScript. No backend, API keys, subscription, or third-party Swift packages are required.
 
+<p align="center">
+  <img src="DockImg.png" alt="DockTune preview" width="100%">
+</p>
+
 ## Features
 
 - Apple Music and Spotify integration
